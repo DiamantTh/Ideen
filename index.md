@@ -30,6 +30,7 @@ Die UN-Behindertenrechtskonvention ist dafür der verbindliche menschenrechtlich
 - [Freie Software, Linux, Lizenzen und Entwicklung](freie-software-linux-lizenzen-und-entwicklung.md) – offene Technik, Nutzerfreiheit und faire Entwicklungskultur.
 - [KI-Modelle, Automatisierung und Digitale Werkzeuge](ki-modelle-automatisierung-und-digitale-werkzeuge.md) – nützliche Tools ohne Technik-Show und ohne neue Blackboxen.
 - [Netz, DNS, Mail, Provider und IT-Sicherheit](netz-dns-mail-provider-und-it-sicherheit.md) – Infrastruktur, auf die man sich verlassen können muss.
+- [Reich für jeden – günstiges Hosting als Gegenentwurf zu Luxusdomains](reich-fuer-jeden.md) – digitale Teilhabe, Hostingmodelle und faire Registry-Preise.
 - [Minecraft, Server, Modding und Community](minecraft-server-modding-und-community.md) – Spielsysteme, Serverideen und faire Community-Strukturen.
 
 ## Gesellschaft und Rechte
